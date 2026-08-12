@@ -32,6 +32,7 @@ README.md
 requirements.txt
 LICENSE
 .gitignore
+.gitattributes
 ```
 
 The original Jupyter notebooks (data preparation, DICOM→frame extraction, teacher inference, held-out evaluation, and the β sensitivity sweep) are available in the project workspace but are **not** part of this public release, both because they are exploratory and because they contain patient identifiers.
@@ -131,7 +132,7 @@ These match Table 1 of the paper. The symbols are the paper's notation; the righ
 | Temporal smoothness weight | `β` | 0.10 | `LAMBDA_TEMPORAL` |
 | Sequence length | `T` | 11 | `CLIP_LEN` |
 | Center anchor frame weight | `w_center` | 5.0 | `CENTER_FRAME_WEIGHT` |
-| Low-confidence cutoff | `S_conf` | 0.85 | `LOW_CONF_THRESHOLD` |
+| Low-confidence cutoff | `S_conf` | 0.85 | `--low-conf-threshold` |
 
 Differential learning rates: `η_enc = 1e-5` (spatial backbone), `η_temp = 1e-4` (temporal bottleneck), AdamW with `1e-5` weight decay and cosine annealing to `1e-6`.
 

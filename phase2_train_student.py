@@ -402,7 +402,7 @@ class TemporalClipDataset(Dataset):
                 sh = min(arr.shape[1], target_shape[1])
                 sw = min(arr.shape[2], target_shape[2])
                 yt0 = (arr.shape[0] - st) // 2
-                xt0 = (arr.shape[1] - sw) // 2
+                xt0 = (arr.shape[1] - sh) // 2
                 xt1 = (arr.shape[2] - sw) // 2
                 oy0 = (target_shape[0] - st) // 2
                 oy1 = (target_shape[1] - sh) // 2
