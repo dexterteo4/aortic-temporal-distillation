@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Environments / IDE ---
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Medical image data & PHI (NEVER commit) ---
+# Cine frames, expert masks, and the annotation map contain patient identifiers.
+2D_nifti_frames_from_dicom/
+2D_segs/
+annotations.json
+*.nii
+*.nii.gz
+*.dcm
+*.dicom
+*.nrrd
+*.mha
+*.mhd
+
+# --- Model checkpoints ---
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# --- Generated outputs (pseudo-labels, correction logs, run outputs) ---
+a-unet_teacher_high_capacity (Custom)/
+labels_frames_ML_high_capacity (Custom)/
+labels_frames_ML_corrected_high_capacity (Custom)/
+*_Bottleneck_high_capacity*/
