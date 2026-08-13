@@ -158,7 +158,7 @@ If you use this code, please cite the accompanying paper:
   eprint        = {XXXX.XXXXX},           % TODO: your arXiv number, e.g. 2608.12345
   archivePrefix = {arXiv},
   primaryClass  = {eess.IV},
-  note          = {Code available at https://github.com/<owner>/<repo>}
+  note          = {Code available at https://github.com/dexterteo4/aortic-temporal-distillation}
 }
 ```
 
