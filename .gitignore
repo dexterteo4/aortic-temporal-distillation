@@ -51,3 +51,9 @@ a-unet_teacher_high_capacity (Custom)/
 labels_frames_ML_high_capacity (Custom)/
 labels_frames_ML_corrected_high_capacity (Custom)/
 *_Bottleneck_high_capacity*/
+
+# --- Conference submission artifacts (camera-ready, LTP form) ---
+STACOM_*/
+STACOM_*.zip
+*_LTP.docx
+*_LTP.pdf
